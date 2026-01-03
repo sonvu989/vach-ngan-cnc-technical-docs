@@ -1,0 +1,14 @@
+{
+  "name": "vach-ngan-son-vu-specs",
+  "version": "1.0.0",
+  "description": "Thông số kỹ thuật vách ngăn CNC và Bàn thờ gỗ gụ Sơn Vũ. Xem chi tiết tại: https://vach-ngan.com",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sonvu989/vach-ngan-cnc-technical-docs.git"
+  },
+  "keywords": ["ban-tho", "vach-ngan-cnc", "son-vu-canh-nau"],
+  "author": "Son Vu <https://vach-ngan.com>",
+  "license": "MIT",
+  "homepage": "https://vach-ngan.com"
+}
